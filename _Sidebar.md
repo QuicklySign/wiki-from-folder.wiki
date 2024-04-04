@@ -7,11 +7,11 @@
 <details open>
 <summary><strong>features</strong></summary>
 
-<a href="/QuicklySign/wiki-from-folder/wiki/file-name-prefixing">File name prefixing</a><br>
-<a href="/QuicklySign/wiki-from-folder/wiki/link-processing">Link processing</a><br>
-<a href="/QuicklySign/wiki-from-folder/wiki/sidebar">Sidebar</a><br>
-<a href="/QuicklySign/wiki-from-folder/wiki/desired-features">Desired features</a><br>
-<a href="/QuicklySign/wiki-from-folder/wiki/features">Features</a><br>
+<a href="/QuicklySign/wiki-from-folder/wiki/file-name-prefixing">File name prefixing</a><hr>
+<a href="/QuicklySign/wiki-from-folder/wiki/link-processing">Link processing</a><hr>
+<a href="/QuicklySign/wiki-from-folder/wiki/sidebar">Sidebar</a><hr>
+<a href="/QuicklySign/wiki-from-folder/wiki/desired-features">Desired features</a><hr>
+<a href="/QuicklySign/wiki-from-folder/wiki/features">Features</a><hr>
 <details>
 <summary><strong>test folder</strong></summary>
 
